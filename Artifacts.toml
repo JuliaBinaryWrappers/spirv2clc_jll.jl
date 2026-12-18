@@ -1,160 +1,160 @@
 [[spirv2clc]]
 arch = "aarch64"
-git-tree-sha1 = "450433803ffb9f5bdf98d546655dab0759c23dd7"
+git-tree-sha1 = "a3354b1f976ab08f89e820be2edbae155fde84ab"
 os = "macos"
 
     [[spirv2clc.download]]
-    sha256 = "7f8ff8de29d84ce2b6db7c667f93d9a1d735e0ee457280f166bda221001265df"
-    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.8+0/spirv2clc.v0.2.8.aarch64-apple-darwin.tar.gz"
+    sha256 = "1be1fe33afa936f747f17177502ffff2d72dda2afb4404fdefcfe8d3acc37ca7"
+    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.aarch64-apple-darwin.tar.gz"
 [[spirv2clc]]
 arch = "aarch64"
-git-tree-sha1 = "07859b1ecd618eddeb81f0625a2cad6bf3f68d0f"
+git-tree-sha1 = "ddcbe5d55295f03c2a26b2cf462b3a88bbaffb46"
 libc = "glibc"
 os = "linux"
 
     [[spirv2clc.download]]
-    sha256 = "60bc1d0b270c299770a9246dc243c2a28a083271d31054592f8b8c460661ef86"
-    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.8+0/spirv2clc.v0.2.8.aarch64-linux-gnu.tar.gz"
+    sha256 = "d92d8096ff7a59d76700f402b777ec19413af7a0ec5be034f118c9ac55ad86e1"
+    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.aarch64-linux-gnu.tar.gz"
 [[spirv2clc]]
 arch = "aarch64"
-git-tree-sha1 = "2710a964b14656a8357e2b383e58ed10722162c4"
+git-tree-sha1 = "dd4fa8afe784e0ea2dfdd2208ebb6da77b9a26e4"
 libc = "musl"
 os = "linux"
 
     [[spirv2clc.download]]
-    sha256 = "fc830f9cb411a61db8b8e210bf011860da5cf7bba137e92bdbc5c213464ffc9d"
-    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.8+0/spirv2clc.v0.2.8.aarch64-linux-musl.tar.gz"
+    sha256 = "b43c70ba3fa3c0519206390dd75cf7971e0b7bc6cfa72e4d5f6732b10d446d2b"
+    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.aarch64-linux-musl.tar.gz"
 [[spirv2clc]]
 arch = "aarch64"
-git-tree-sha1 = "d87c34450d39c59d7e9cbda403c3b0f3cda0438d"
+git-tree-sha1 = "af0feab9d288cbfb912143fb7924198dd9eaeec5"
 os = "freebsd"
 
     [[spirv2clc.download]]
-    sha256 = "326cb3d10ea639f631eb5f699fa85a196692fafc9bdf8a42a3813270cf77ee89"
-    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.8+0/spirv2clc.v0.2.8.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "11d39e87c317e143821359ec93d42fe422636ac2da302bc375e64aa0137607a8"
+    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.aarch64-unknown-freebsd.tar.gz"
 [[spirv2clc]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "5a0ed01f42cdd5a97d46035ef14cf6a70f23751e"
+git-tree-sha1 = "84e63c5b783e6df2b3a8c80561860775618168d4"
 libc = "glibc"
 os = "linux"
 
     [[spirv2clc.download]]
-    sha256 = "783a293e9592f02f78352457ca218d973b86caa8b54842f77631d4de2bb815c7"
-    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.8+0/spirv2clc.v0.2.8.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "e0afc036249d8fde362ea199fc7b4c68f0863cb1c42398457249e516ef1ea3df"
+    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.armv6l-linux-gnueabihf.tar.gz"
 [[spirv2clc]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "e150864024e6d74675cd22dd82ad5c768884ae60"
+git-tree-sha1 = "152735b7a2fdd1e01afc4199490dc9bdbbf19866"
 libc = "musl"
 os = "linux"
 
     [[spirv2clc.download]]
-    sha256 = "2035d27caa0a444805fbba15de6e77bbbffc17ea55a1d61e26f4ba1d10100b5e"
-    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.8+0/spirv2clc.v0.2.8.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "fd24ca5ac82bef74f6360c6edef867edee58bfdbc0094e8f77be3d09d851328d"
+    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.armv6l-linux-musleabihf.tar.gz"
 [[spirv2clc]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "9686d49c93a4d4d90b88efb7d1c8b8e2192a87c7"
+git-tree-sha1 = "b3546acf7675f073e42b53d2a8cadc4fd311b1f1"
 libc = "glibc"
 os = "linux"
 
     [[spirv2clc.download]]
-    sha256 = "bae817a27c292fdbb4df45b27d7dfc998636b241969b47bf9c40a4f6479acd23"
-    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.8+0/spirv2clc.v0.2.8.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "77f949952e8cc62edea63196adf7265c866650703f152a905e318c06dcf64a72"
+    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.armv7l-linux-gnueabihf.tar.gz"
 [[spirv2clc]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "1d8c4ca9bf8bee0c4897dd396fd568b33c7eb38e"
+git-tree-sha1 = "7d60c2440febf06f34fc3be5eede4dcfb74eb26d"
 libc = "musl"
 os = "linux"
 
     [[spirv2clc.download]]
-    sha256 = "dc8da596c75cd4b9ebc9f3b5bb0f2ee53407d6a5e239f989f5f0b0eafaada03d"
-    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.8+0/spirv2clc.v0.2.8.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "ea5585f89c6bf5df243da23d7296332a389e4263512c8396a907f469da623070"
+    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.armv7l-linux-musleabihf.tar.gz"
 [[spirv2clc]]
 arch = "i686"
-git-tree-sha1 = "6eabf1ba0d875320213d75b973037b4d24d3d968"
+git-tree-sha1 = "eb03492fcb6bb22b9c99949fa216ea79e088e347"
 libc = "glibc"
 os = "linux"
 
     [[spirv2clc.download]]
-    sha256 = "1718ec8af4f31b7a3152f4dc13699976662b9a5f3f055ea9b501f77adb06fea7"
-    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.8+0/spirv2clc.v0.2.8.i686-linux-gnu.tar.gz"
+    sha256 = "4377bffc7638b3032a07b3d3925f10c9e280cc6381fcf3c2d4a22ce24b9f4c55"
+    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.i686-linux-gnu.tar.gz"
 [[spirv2clc]]
 arch = "i686"
-git-tree-sha1 = "b5fc68deecc75ba4f0c35d5bdd9915f262e3fd2d"
+git-tree-sha1 = "45094514b43e86f9076982e47b162668994b9e9f"
 libc = "musl"
 os = "linux"
 
     [[spirv2clc.download]]
-    sha256 = "3dee1cdf243d7444695fd59919ed7e3c9a7a1622ccb76b18551da2665f3c0994"
-    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.8+0/spirv2clc.v0.2.8.i686-linux-musl.tar.gz"
+    sha256 = "4494a4cecaeaa773e0e887491384d4743b4dd43189c0e84f8cc0298de22e6cc4"
+    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.i686-linux-musl.tar.gz"
 [[spirv2clc]]
 arch = "i686"
-git-tree-sha1 = "2c1a574ea09088294a6c39a1e80e3afaef8b4682"
+git-tree-sha1 = "d68ce6d1e38c67eb578535b9f7264317e40b44c6"
 os = "windows"
 
     [[spirv2clc.download]]
-    sha256 = "92a7335f6a8b83152b8e69a3fed4e262c0a8598237197da5db25f6505de16e28"
-    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.8+0/spirv2clc.v0.2.8.i686-w64-mingw32.tar.gz"
+    sha256 = "2182b3370b7a734d2884d8d32c067ac05e9fe3dbdce9566b402768e00d1c7416"
+    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.i686-w64-mingw32.tar.gz"
 [[spirv2clc]]
 arch = "powerpc64le"
-git-tree-sha1 = "fc98400db8d2f591f1c22fbc6a9ed63d539c0850"
+git-tree-sha1 = "87d65c2569b3b710dc261d79bab90e144dd70490"
 libc = "glibc"
 os = "linux"
 
     [[spirv2clc.download]]
-    sha256 = "3a488e2f32ee3228eaf77c8d6f1112c13bfce1b9f0a41a55361454aa9bd0c28e"
-    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.8+0/spirv2clc.v0.2.8.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "b93657ea452d103bebeb94e19801d7c49480319c1c31e5f809365743eb67201e"
+    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.powerpc64le-linux-gnu.tar.gz"
 [[spirv2clc]]
 arch = "riscv64"
-git-tree-sha1 = "9b729c6fae988acd7d656e11f4d099e3d481c107"
+git-tree-sha1 = "e37ccd60ae2b2131c83ee1f164074f70f4dc0e8f"
 libc = "glibc"
 os = "linux"
 
     [[spirv2clc.download]]
-    sha256 = "e2f8b1f6ec94aa91f79de4b3c85f8baf67b552164c1a8b51785baf90091f0c29"
-    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.8+0/spirv2clc.v0.2.8.riscv64-linux-gnu.tar.gz"
+    sha256 = "68c06ca0821f5b28c80e2dfc44a1fc2f8ca4a313a63bc4397fcdc9556e416a15"
+    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.riscv64-linux-gnu.tar.gz"
 [[spirv2clc]]
 arch = "x86_64"
-git-tree-sha1 = "4373124f0424c4923491a0d6299cc748620999cc"
+git-tree-sha1 = "d375835fa98e5e71bde57e91f556da4b07f01494"
 os = "macos"
 
     [[spirv2clc.download]]
-    sha256 = "3633efbc614e1e34ca993be677e96a029cb28c9eb4ba7967e6593dfaf72b6f6d"
-    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.8+0/spirv2clc.v0.2.8.x86_64-apple-darwin.tar.gz"
+    sha256 = "678ad93a15aa030bca6559194bec0f4a8b6a648be2d31310358d19a71d69374c"
+    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.x86_64-apple-darwin.tar.gz"
 [[spirv2clc]]
 arch = "x86_64"
-git-tree-sha1 = "da79e44fb7ca90c1f204614325ef3a1d5ec02c2b"
+git-tree-sha1 = "9c135dfbd63a4995698d06750ef6cde538b5c78b"
 libc = "glibc"
 os = "linux"
 
     [[spirv2clc.download]]
-    sha256 = "553ccf0cfb5f84faf179092e63f9424014048e5f505f4426a81c31faa447254c"
-    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.8+0/spirv2clc.v0.2.8.x86_64-linux-gnu.tar.gz"
+    sha256 = "14742426ceda1091b7d7a5d94437a39256c69587131d43753faf20711e3f2b87"
+    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.x86_64-linux-gnu.tar.gz"
 [[spirv2clc]]
 arch = "x86_64"
-git-tree-sha1 = "7885da99a72a359cb28bf2a2ccf192ca465aba94"
+git-tree-sha1 = "8cef1555ef091936472c60f98c07e9e1b4e2a7ad"
 libc = "musl"
 os = "linux"
 
     [[spirv2clc.download]]
-    sha256 = "20e38f8f36fceffb9159c43572d951827916c28276212099e645e873c0fb2fa9"
-    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.8+0/spirv2clc.v0.2.8.x86_64-linux-musl.tar.gz"
+    sha256 = "fc0f9101c842e9ff65c5fd3517b6531a229911aebd43ec8c7bdd6ba76e8a2710"
+    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.x86_64-linux-musl.tar.gz"
 [[spirv2clc]]
 arch = "x86_64"
-git-tree-sha1 = "d280a6397345bdb720d6cd195f58531406b5aa53"
+git-tree-sha1 = "5ccadeeaebd415524a54692d3da16629769c6a8b"
 os = "freebsd"
 
     [[spirv2clc.download]]
-    sha256 = "d82731160fc50fc0e592abfc5e1eaa31640f1e4a95e4b70939ff5aa96af2fff3"
-    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.8+0/spirv2clc.v0.2.8.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "d402a3c8bef76baa5fe0c17c19205e53c87713194b9ee11c25ff04a213dd57d1"
+    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.x86_64-unknown-freebsd.tar.gz"
 [[spirv2clc]]
 arch = "x86_64"
-git-tree-sha1 = "123a1d17d730fe252225ae8e1aef423dde9a591c"
+git-tree-sha1 = "990a48fbc219027899d24893ec1a2ede60925639"
 os = "windows"
 
     [[spirv2clc.download]]
-    sha256 = "bc7e194811f83f3de9766c1e2c100620c3d6313ecf400cb3afea5277a55dfd54"
-    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.8+0/spirv2clc.v0.2.8.x86_64-w64-mingw32.tar.gz"
+    sha256 = "8de87e65463439fcec6d6e0645fbb5e8374587bee2c2c440e23c8405024b2afb"
+    url = "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.x86_64-w64-mingw32.tar.gz"
